@@ -1,1 +1,4 @@
-Welcome to the Hangers-Academy wiki!
+- Servers
+- Channels within servers
+- Live chat
+- Direct Messaging via private servers
