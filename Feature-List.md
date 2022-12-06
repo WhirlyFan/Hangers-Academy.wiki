@@ -3,16 +3,23 @@
 - Users can sign up, log in, and log out.
 - Users can use a demo log in to try the site.
 - User's cannot use any features without logging in.
-- Logged in users are redirected to their friends page, with their servers listed on the left.
+- Logged in users are redirected to their direct messages page, with their servers listed on the left.
 - Logged out users are redirected to the landing page, asking the user to sign up/log in. 
 ## 2. Servers
-- Logged in users can create servers.
-- Logged in users can 
+- Logged in users can create and delete their own servers.
+- Logged in users can join and leave other servers
 ## 3. Channels within servers
+- Logged in users who are the owner of a server can create and delete channels within that server.
 ## 4. Live chat
+- Logged in users can chat live in a channel within a server.
+- Logged in users can edit and delete their own chat messages.
 ## 5. Direct Messaging via private servers
+- Logged in users can create and delete a private server with one other user for direct messaging.
 
 # Bonus
 ## 5. Online status
+- A logged in user's status is set to 'online' when logged in, and is set to 'offline' when logged out.
 ## 6. Friends List
+- A user can add/delete friends
+- A friends list appears on each user's direct messages page. 
 
