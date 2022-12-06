@@ -1,10 +1,10 @@
 # Main
 ## 1. Servers
-- Channels within servers
-- Live chat
-- Direct Messaging via private servers
+## 2. Channels within servers
+## 3. Live chat
+## 4. Direct Messaging via private servers
 
 # Bonus
-- Online status
-- Friends List
+## 5. Online status
+## 6. Friends List
 
