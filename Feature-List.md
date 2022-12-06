@@ -1,8 +1,10 @@
 # Main
-## 1. Servers
-## 2. Channels within servers
-## 3. Live chat
-## 4. Direct Messaging via private servers
+## 1. New account creation, login, logout, guest demo login/logout
+- hello
+## 2. Servers
+## 3. Channels within servers
+## 4. Live chat
+## 5. Direct Messaging via private servers
 
 # Bonus
 ## 5. Online status
