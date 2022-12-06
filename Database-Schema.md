@@ -1,1 +1,1 @@
-[Discord DB Schema](<iframe width="560" height="315" src='https://dbdiagram.io/embed/638e6ab9bae3ed7c4544e758'> </iframe>)
+<iframe width="560" height="315" src='https://dbdiagram.io/embed/638e6ab9bae3ed7c4544e758'> </iframe>
