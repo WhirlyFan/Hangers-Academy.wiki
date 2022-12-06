@@ -20,9 +20,9 @@
 - Logged in users can create and delete a private server with one other user for direct messaging.
 
 # Bonus
-## 5. Online status
+## 6. Online status
 - A logged in user's status is set to 'online' when logged in, and is set to 'offline' when logged out.
-## 6. Friends List
+## 7. Friends List
 - A user can add/delete friends
 - A friends list appears on each user's direct messages page. 
 
