@@ -41,7 +41,7 @@
     * The current settings such as name and server icon should be displayed and I can change them
 * Deleting Servers
   * When I try to delete a server:
-    * If I am the owner, it will confirm with me before fully deleting
+    * (Optional) If I am the owner, it will confirm with me before fully deleting
     * If I am not the owner, I will just leave the server and no longer see myself as a member of the server
 
 ### Feature 2: Channels
@@ -55,15 +55,16 @@
   * As an owner of a server, I want to be able to click a ‘gear’ icon or right click the channel to update the channel name.
   * If I am not an owner, I would not have access to updating the channels
 * Deleting Channels
-  * As an owner of a server, I want to be able to click a ‘gear’ icon or right click the channel to delete the channel
+  * (Optional) As an owner of a server, I want to be able to click a ‘gear’ icon or right click the channel to delete the channel
     * I would want to be prompted with a message asking for confirmation
   * If I am not an owner, I would not have access to delete the channel
 
 ### Feature 3: Live Chat
-* Creating: As a logged-in user, I can send messages to channels on servers.
-  * If I view the messages I can see the username of the message owner and the timestamp of when it was sent.
+* Creating: As a logged-in user, I can send messages:
+  * To channels in public servers for others to see
+  * To private servers between me and another user
 * Reading: As a logged-in user, I can read messages in channels on servers.
-  * If I view the messages I can see the username of the message owner and the timestamp of when it was sent.
+  * When viewing the messages of a public and private server, I can see the username of the message owner and the timestamp of when it was sent.
 * Updating: As a logged-in and authorized user, I can edit the message's contents.
   * If I edit a message it will push the changes to all other viewers so they can see the changes.
 * Deleting: As a logged-in and authorized user, I can delete the message's contents.
@@ -71,22 +72,15 @@
 * (Optional) Add Tenor API Integration
   * Send and read gifs using the Tenor API
 
-### Feature 4: Direct Messaging
-* Create Private Direct Messaging Server
-  * As a logged in user, I want to be able to create a private direct messaging server with one other user
-    * When I’m on the  /private-servers page:
-      * A modal appears with a new private server form
-        * So that I can create a new private server and chat with just one friend
-* View Private Server
-  * As a logged-in user, I want to be able to view a specific private server, as well as its associated members and chat
-    * When I’m on the /private-servers/:id page:
-      * I can view the live chat between me and the other member of the private chat
-      * I can send a message directly to that member
-      * I can view the other member in the server 
-* Delete Private Server 
-  * As a logged-in user, I want to be able to delete a private server between me and another user
-    * When I am on the /private-servers/:id page:
-      * A button appears with a trash can icon
-      * When I click on that button, the private server is deleted, along with the live chat associated with it, and I am redirected to the /private-servers page
+### Feature 4: Friends
+* Adding/creating friends: As a logged-in user, I can add new friends
+  * I can add friends by selecting other users, and be able to click a button that adds them if we are not already friends
+  * (Optional) Give me a confirmation that we are newly added friends
+* Reading: As a logged-in user, I can view all my friends
+  * I can go to a tab that will list out all of my friends’ names
+* Deleting: As a logged-in user, I can delete any of my friends
+  * When viewing my friends, I am given the option to select a friend and delete them
+  *(Optional) Before deleting it will ask for confirmation
+
 
 
