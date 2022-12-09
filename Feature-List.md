@@ -13,16 +13,15 @@
 - Logged in users who are the owner of a server can create and delete channels within that server.
 - Logged in users can view all channels within a server they own or are a member in.
 ## 4. Live chat
-- Logged in users can chat live in a channel within a server.
+- Logged in users can chat live in a channel within a  public and private server.
 - Logged in users can edit and delete their own chat messages.
-- Logged in users can view all messages in all channels they are in.
-## 5. Direct Messaging via private servers
-- Logged in users can create and delete a private server with one other user for direct messaging.
+- Logged in users can view all messages in all servers they are a member in.
+## 5. Friends List
+- A friends list appears on each user's direct messages page. 
+- A logged in user can add friends to their friend's list
+- Logged in users can delete a friend from their friend's list
 
 # Bonus
 ## 6. Online status
 - A logged in user's status is set to 'online' when logged in, and is set to 'offline' when logged out.
-## 7. Friends List
-- A user can add/delete friends
-- A friends list appears on each user's direct messages page. 
 
