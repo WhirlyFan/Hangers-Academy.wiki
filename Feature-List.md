@@ -14,7 +14,8 @@
 - Logged in users can view all channels within a server they own or are a member in.
 ## 4. Live chat
 - Logged in users can chat live in a channel within a  public and private server.
-- Logged in users can edit and delete their own chat messages.
+- Logged in users can edit their own messages.
+- Logged in users can delete their own messages.
 - Logged in users can view all messages in all servers they are a member in.
 ## 5. Friends List
 - A friends list appears on each user's direct messages page. 
